@@ -40,3 +40,15 @@ test("only the isolated route references the new media and service links", async
     "https://www.fiverr.com/monsdev/reverse-engineer-and-modify-closed-source-software-or-games"
   ]);
 });
+
+test("GoatCounter counts both Fiverr links independently, including repeated clicks", async () => {
+  const html = await readFile(new URL("../dist/client/fiverr/index.html", import.meta.url), "utf8");
+  assert.equal(html.split('data-goatcounter="https://monsdev.goatcounter.com/count"').length, 2);
+  assert.equal(html.split('src="https://gc.zgo.at/count.js"').length, 2);
+  const tracked = [...html.matchAll(/<a\b[^>]*data-goatcounter-click="([^"]+)"[^>]*>/g)];
+  assert.deepEqual(tracked.map(match => match[1]), ["app-store-gig-click", "modification-gig-click"]);
+  for (const [link] of tracked) {
+    assert.match(link, /data-goatcounter-no-session="1"/);
+    assert.match(link, /href="https:\/\/www\.fiverr\.com\/monsdev\//);
+  }
+});
