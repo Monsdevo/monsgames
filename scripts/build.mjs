@@ -8,6 +8,13 @@ await rm(dist, { recursive: true, force: true });
 await mkdir(resolve(dist, "client", "assets"), { recursive: true });
 await mkdir(resolve(dist, "server"), { recursive: true });
 for (const file of ["index.html", "bad-haunts.html", "personal.css", "portfolio.css", "portfolio.js", "CNAME", "app-ads.txt", "privacy.html", "privacy-policy.html", "arkive-privacypolicy.html", "arkive-support.html", "arkive.html"]) await cp(resolve(root, file), resolve(dist, "client", file));
+const services = resolve(dist, "client", "fiverr");
+await mkdir(services, { recursive: true });
+for (const name of [
+  "index.html", "style.css", "page.js", "montserrat-black.woff2", "montserrat-license.txt",
+  "alpine.webp", "racer.webp", "alpine-poster.webp", "racer-poster.webp",
+  "app-store.mp4", "modifications.mp4", "review-loop.webm", "garage-loop.webm", "services.png"
+]) await cp(resolve(root, "fiverr", name), resolve(services, name));
 for (const file of ["bad-haunts-logo.png", "mons-games-mark.png", "mons-games-social.png"]) await cp(resolve(root, "assets", file), resolve(dist, "client", "assets", file));
 await cp(resolve(root, "assets/arkive"), resolve(dist, "client/assets/arkive"), { recursive: true });
 // Public allow-list keeps experiments, source, archives and design briefs private.

@@ -1,0 +1,289 @@
+@font-face {
+  font-family: Montserrat;
+  src: url("/fiverr/montserrat-black.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TASA Orbiter";
+  src: url("/assets/fonts/tasa-orbiter-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Anton;
+  src: url("/assets/fonts/anton.ttf") format("truetype");
+  font-display: swap;
+}
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --ink: #f6faff;
+  --blue: #030d27;
+  --aqua: #54dcff;
+  --green: #a1eb8b;
+  --accent: var(--aqua);
+  --bar: 76px;
+  scroll-padding-top: var(--bar);
+  scrollbar-color: #6b8dae var(--blue);
+  caret-color: var(--accent);
+}
+body {
+  margin: 0;
+  background: #020608;
+  color: var(--ink);
+  font: 450 clamp(1rem, 1.29vw, 1.16rem)/1.52 "TASA Orbiter", sans-serif;
+}
+::selection { background: var(--accent); color: #05112a }
+[hidden] { display: none !important }
+h1, h2, p, fieldset { margin: 0 }
+h1, h2 { line-height: 1.08 }
+p + p { margin-top: .9em }
+button, a { color: inherit; font: inherit; text-underline-offset: .24em }
+button { padding: 0; cursor: pointer; background: none; border: none }
+a { text-decoration: none }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px }
+svg { flex: none; width: 1.3em; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2 }
+.wrap { width: min(86%, 1220px); margin-inline: auto }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: #020b20;
+  border-bottom: 1px solid #b3dfff24;
+}
+.bar, nav, .brand { display: flex; align-items: center }
+.bar { min-height: calc(var(--bar) - 1px); justify-content: space-between }
+.brand { gap: .43em; font: 900 1.28rem/1 Montserrat, sans-serif; letter-spacing: .035em }
+.brand svg { fill: var(--aqua); stroke: none; width: 1.44em }
+nav { gap: clamp(18px, 3vw, 44px); font-size: 1rem; font-weight: 630 }
+nav a { padding-block: 12px; color: #e7f1ff; position: relative }
+nav a:last-of-type { --accent: var(--green) }
+nav a::after {
+  content: ""; position: absolute; bottom: 3px; left: 0; right: 0;
+  height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left;
+}
+nav a[aria-current], nav a:hover, .watch:hover { color: var(--accent) }
+nav a:is([aria-current], :hover)::after { transform: scaleX(1) }
+section { overflow: clip }
+#app-store {
+  background:
+    radial-gradient(ellipse at 81% 36%, #1053d5 0%, #0a338a 17%, transparent 47%),
+    radial-gradient(ellipse at 4% 0%, #082055, transparent 44%),
+    linear-gradient(var(--blue) 42%, #020b1c 74%, #020608);
+}
+.stage {
+  display: grid; grid-template-columns: 54% 46%;
+  align-items: center; position: relative; isolation: isolate;
+  min-height: clamp(630px, 51vw, 735px);
+  padding-block: clamp(56px, 6vw, 86px);
+}
+.copy { container-type: inline-size; position: relative; z-index: 1 }
+h1, #mods-title { white-space: nowrap; width: fit-content; letter-spacing: -.04em }
+h1 { font: 900 13.1cqw/.99 Montserrat, sans-serif; letter-spacing: -.026em; margin-bottom: .35em }
+h1 span, #mods-title span { display: block; color: var(--accent) }
+h1 span { font-size: 1.49em; margin-left: -.016em }
+@supports (background-clip: text) {
+  h1 span {
+    background: linear-gradient(#c9ffff 16%, #79f6ff 45%, #2cc4f5 89%);
+    background-clip: text; color: transparent;
+  }
+}
+.copy p { max-width: 50ch; color: #e1ebff; text-wrap: pretty }
+.copy .price {
+  margin-top: 1.8em; color: #d2e2ff; font-size: .92em;
+  font-variant-numeric: tabular-nums;
+}
+.price strong { font-size: 1.18em; color: var(--ink); font-weight: 750 }
+.actions { margin-top: 1em; display: flex; align-items: center; gap: 14px 27px; flex-wrap: wrap }
+.actions > * { display: inline-flex; justify-content: center; align-items: center; min-height: 54px; gap: 12px; font-size: 1rem }
+.gig {
+  color: #02122a; background: var(--accent); padding: 12px 24px;
+  font-weight: 770; border-radius: 99px;
+}
+.gig svg { stroke-width: 2.4 }
+.gig:hover { background: color-mix(in srgb, var(--accent), white 30%) }
+.gig:hover svg { transform: translate(2px, -2px) }
+.watch { font-weight: 620; font-variant-numeric: tabular-nums }
+.watch svg { width: 30px; stroke-width: 1.65; color: var(--accent) }
+.art img { display: block; width: 100%; height: auto }
+.phone {
+  position: absolute; width: 44%; right: -2%; top: 50%;
+  transform: translateY(-50%); pointer-events: none;
+}
+.phone::before {
+  position: absolute; inset: -15% -40% -4% -60%;
+  transform: skewX(-21deg); z-index: -1; content: "";
+  background: linear-gradient(90deg, transparent 20%, #104feb52 33%, #166effa8 37%, #061d5c4d 40%, transparent 60%, #2474ff77 76%, transparent 82%);
+  mask-image: linear-gradient(transparent, black 40%, black 60%, transparent 93%);
+}
+.phone img {
+  mask-image: linear-gradient(to right, transparent, black 9%, black 81%, transparent),
+    linear-gradient(transparent, black 6%, black 93%, transparent);
+  mask-composite: intersect;
+}
+.case, .scope {
+  padding-block: clamp(44px, 4.5vw, 72px);
+  display: grid; grid-template-columns: 38% 1fr; gap: 6%;
+  border-top: 1px solid #98bfff42;
+}
+.case { color: #d2dff4 }
+.case h2 { font-size: clamp(1.8rem, 2.8vw, 2.5rem); letter-spacing: -.035em; color: var(--ink); text-wrap: balance }
+.case h2 em { font-style: normal; white-space: nowrap }
+.case h2 span { color: var(--aqua) }
+.note { font-size: .92em; color: #adc2df }
+#modifications {
+  --accent: var(--green); --ink: #f6f7ed;
+  color: var(--ink);
+  background: radial-gradient(ellipse at 80% 41%, #325b3a, transparent 43%),
+    linear-gradient(#020608, #061011 30%, #091315 68%, #030907);
+}
+#modifications .stage { padding-top: clamp(66px, 7vw, 108px) }
+#mods-title {
+  font: 400 14.7cqw/1.06 Anton, sans-serif;
+  letter-spacing: -.02em;
+}
+#mods-title span { font-size: 1.216em }
+#modifications p { color: #d9e6df }
+#modifications .specialty {
+  font-size: 4.45cqw; font-weight: 750; letter-spacing: .24em;
+  margin: .53em 0 1.16em; line-height: 1.15; color: var(--ink);
+}
+.specialty + p { margin: 0 }
+@media (min-width: 721px) {
+  #modifications .copy p { max-width: min(50ch, 90%) }
+}
+.garage { position: relative; align-self: center }
+.garage img {
+  width: 149.67%; margin: -18% 0 0 -38.67%;
+  mask-image: linear-gradient(90deg, transparent 11%, #0003 23%, black 27%, black 90%, transparent),
+    linear-gradient(transparent, black 24%, black 78%, transparent);
+  mask-composite: intersect;
+}
+.example {
+  position: relative; width: min(315px, 83%); min-width: 0;
+  margin: -16% auto 0; padding: 14px;
+  background: #0e191c; border: 1px solid #648173; border-radius: 15px;
+}
+.example legend { position: absolute; top: -2.1em; left: 0; width: 100%; text-align: center; font-size: .92rem; font-weight: 650; color: #edf8eb }
+.switch, .rows { display: grid; gap: 6px; font-size: 1rem; font-weight: 680 }
+.switch { grid-template-columns: 1fr 1fr; margin-bottom: 10px }
+.switch label { position: relative; border-radius: 7px; padding: 10px 0; text-align: center; cursor: pointer; color: #c5d8d1 }
+.switch input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer }
+.switch label:has(:focus-visible) { outline: 2px solid white; outline-offset: 2px }
+.switch label:has(:checked) { background: var(--green); color: #061011 }
+.switch label:not(:has(:checked)):hover { background: #1b3328 }
+.rows { height: 126px }
+.rows div { display: flex; align-items: center; justify-content: space-between; padding: 5px 12px; border-radius: 5px; background: #233035 }
+.rows i { width: 40%; height: 6px; border-radius: 5px; background: linear-gradient(90deg, #b1c3c4 var(--val, 78%), #546264 0) }
+.rows i::before { content: ""; display: block; width: 9px; height: 15px; border-radius: 3px; margin: -4px 0 0 var(--val, 78%); background: #dce9ec }
+.rows div:nth-child(2) i { --val: 52% }
+#change { display: none; background: var(--green); color: #081810 }
+.example:has([value="modified"]:checked) { border-color: var(--green) }
+.example:has([value="modified"]:checked) #change { display: flex }
+.scope { grid-template-columns: 1fr 1.15fr; border-color: #abdbbd47 }
+.scope p { margin: 0 }
+footer { text-align: center; color: #bbcfc4; font-size: .95rem; padding: 30px 16px }
+dialog {
+  width: min(95%, 1000px, 150dvh); max-width: none; padding: 0; border: none;
+  color: var(--ink); background: #091428; border-radius: 12px;
+}
+dialog::backdrop { background: #01050bef }
+body:has(dialog[open]) { overflow: hidden }
+.video-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px 8px 20px }
+.video-bar h2 { font-size: 1.08rem }
+.video-bar button { width: 44px; height: 44px; flex: none; display: grid; place-items: center }
+.video-bar button:hover { color: var(--accent) }
+video { width: 100%; height: auto; display: block; background: black }
+dialog p { padding: 1em }
+dialog a { text-decoration: underline }
+@media (max-width: 1140px) {
+  .wrap { width: 90% }
+  .actions { column-gap: 16px }
+  .actions > * { font-size: .94rem; gap: 8px }
+  .gig { padding-inline: 17px }
+  .phone { right: -4%; width: 48% }
+  .garage img { width: 153.58%; margin-left: -39.58% }
+}
+@media (max-width: 940px) {
+  .stage { grid-template-columns: 55% 45%; min-height: auto }
+  .copy p { max-width: 96% }
+  .actions { gap: 6px }
+  .watch { padding-inline: 10px }
+  .garage img { margin-bottom: 12% }
+  .case, .scope { grid-template-columns: 1fr 1.6fr; gap: 4% }
+}
+@media (max-width: 720px) {
+  :root { --bar: 92px }
+  .bar { flex-direction: column; justify-content: center; gap: 4px; padding-top: 9px }
+  .brand { font-size: 1.08rem }
+  nav { font-size: clamp(.79rem, 3.6vw, .95rem); gap: 5vw }
+  nav a::after { bottom: 6px }
+  .wrap { width: min(88%, 470px) }
+  .stage, .case, .scope { display: block }
+  .stage, #modifications .stage { padding-block: 42px 24px }
+  .copy p { max-width: none }
+  .copy .price { margin-top: 1.25em }
+  .actions { flex-direction: column; align-items: stretch }
+  .actions > * { font-size: 1rem }
+  .gig { padding-inline: 10px }
+  .phone { position: relative; width: 100%; inset: auto; transform: none; margin: 8px auto 0 }
+  #app-store { background: radial-gradient(ellipse at 65% 48%, #1053d5, transparent 38%), linear-gradient(#051841, var(--blue) 53%, #020608 86%) }
+  .case, .scope { padding-block: 38px }
+  .case h2 { margin-bottom: 22px }
+  .garage img { width: 141.86%; margin: -11% 0 0 -35.86% }
+  .example { width: min(315px, 95%); margin-top: -6%; margin-bottom: 20px }
+  .scope p + p { margin-top: 1em }
+}
+@media (max-width: 365px) {
+  .bar { width: 96% }
+  .actions > * { font-size: .92rem }
+  .gig { padding-inline: 5px }
+  nav { font-size: .76rem; gap: 4vw }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth }
+  .gig, .gig svg, nav a, nav a::after, .watch, .switch label { transition: color .18s, background-color .18s, transform .22s ease-out }
+  .example:has([value="modified"]:checked) #change { animation: engage .25s cubic-bezier(.16,1,.3,1) }
+  @keyframes engage { from { opacity: .25; transform: translateY(-6px) } }
+}
+@media (forced-colors: active) {
+  h1 span { color: CanvasText }
+  .switch label:has(:checked), .gig { outline: 2px solid ButtonText }
+}
+
+.ambient {
+  position: absolute;
+  width: 100vw;
+  height: 100%;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  object-fit: cover;
+  pointer-events: none;
+  z-index: -2;
+  opacity: .16;
+  mask-image: linear-gradient(black 68%, transparent 100%);
+}
+#modifications .ambient {
+  opacity: .11;
+  mask-image: linear-gradient(transparent, black 20%, black 70%, transparent);
+}
+.motion {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: #b6ccea;
+  margin-left: -12px;
+}
+.motion svg { width: 22px; stroke-width: 1.65 }
+.motion:hover { color: white }
+.motion.paused .pause-icon, .motion:not(.paused) .play-icon { display: none }
+@media (max-width: 720px) {
+  .motion { position: absolute; top: 2px; right: 4vw; margin: 0 }
+  .ambient { object-position: 40% center }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ambient, .motion { display: none }
+}

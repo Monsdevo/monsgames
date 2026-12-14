@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T12:48:39.168Z",
+  "title": "Design System: Monsdev on Fiverr",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Cool White",
+        "canonical": "#f6faff",
+        "tonalRamp": [
+          "oklch(15% 0.0008 250)",
+          "oklch(26% 0.0016 250)",
+          "oklch(38% 0.0028 250)",
+          "oklch(49% 0.0036 250)",
+          "oklch(60% 0.004 250)",
+          "oklch(72% 0.0036 250)",
+          "oklch(84% 0.0024 250)",
+          "oklch(95% 0.0008 250)"
+        ]
+      },
+      "blue": {
+        "role": "neutral",
+        "displayName": "Midnight Blue",
+        "canonical": "#030d27",
+        "tonalRamp": [
+          "oklch(15% 0.0112 263)",
+          "oklch(26% 0.0224 263)",
+          "oklch(38% 0.0392 263)",
+          "oklch(49% 0.0504 263)",
+          "oklch(60% 0.056 263)",
+          "oklch(72% 0.0504 263)",
+          "oklch(84% 0.0336 263)",
+          "oklch(95% 0.0112 263)"
+        ]
+      },
+      "aqua": {
+        "role": "primary",
+        "displayName": "Alpine Aqua",
+        "canonical": "#54dcff",
+        "tonalRamp": [
+          "oklch(15% 0.0212 217)",
+          "oklch(26% 0.0424 217)",
+          "oklch(38% 0.0742 217)",
+          "oklch(49% 0.0954 217)",
+          "oklch(60% 0.106 217)",
+          "oklch(72% 0.0954 217)",
+          "oklch(84% 0.0636 217)",
+          "oklch(95% 0.0212 217)"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Studio Green",
+        "canonical": "#a1eb8b",
+        "tonalRamp": [
+          "oklch(15% 0.026 140)",
+          "oklch(26% 0.052 140)",
+          "oklch(38% 0.091 140)",
+          "oklch(49% 0.117 140)",
+          "oklch(60% 0.13 140)",
+          "oklch(72% 0.117 140)",
+          "oklch(84% 0.078 140)",
+          "oklch(95% 0.026 140)"
+        ]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Warm Ivory",
+        "canonical": "#f6f7ed",
+        "tonalRamp": [
+          "oklch(15% 0.0026 110)",
+          "oklch(26% 0.0052 110)",
+          "oklch(38% 0.0091 110)",
+          "oklch(49% 0.0117 110)",
+          "oklch(60% 0.013 110)",
+          "oklch(72% 0.0117 110)",
+          "oklch(84% 0.0078 110)",
+          "oklch(95% 0.0026 110)"
+        ]
+      },
+      "action-ink": {
+        "role": "neutral",
+        "displayName": "Action Ink",
+        "canonical": "#02122a",
+        "tonalRamp": [
+          "oklch(15% 0.0118 258)",
+          "oklch(26% 0.0236 258)",
+          "oklch(38% 0.0413 258)",
+          "oklch(49% 0.0531 258)",
+          "oklch(60% 0.059 258)",
+          "oklch(72% 0.0531 258)",
+          "oklch(84% 0.0354 258)",
+          "oklch(95% 0.0118 258)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Example Panel",
+        "canonical": "#0e191c",
+        "tonalRamp": [
+          "oklch(15% 0.0036 205)",
+          "oklch(26% 0.0072 205)",
+          "oklch(38% 0.0126 205)",
+          "oklch(49% 0.0162 205)",
+          "oklch(60% 0.018 205)",
+          "oklch(72% 0.0162 205)",
+          "oklch(84% 0.0108 205)",
+          "oklch(95% 0.0036 205)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "App Store title",
+        "purpose": "Opening two-line heading."
+      },
+      "modifications": {
+        "displayName": "Modifications title",
+        "purpose": "Condensed second service heading."
+      },
+      "body": {
+        "displayName": "Reading copy",
+        "purpose": "Service explanations and case study."
+      },
+      "specialty": {
+        "displayName": "Specialty",
+        "purpose": "Reverse engineering label."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state",
+        "value": "color .18s, background-color .18s, transform .22s ease-out",
+        "purpose": "Action and navigation feedback when motion is enabled."
+      },
+      {
+        "name": "engage",
+        "value": ".25s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Glide Mode entrance when motion is enabled."
+      },
+      {
+        "name": "review-loop",
+        "value": "opacity: .16",
+        "purpose": "Muted review-loop.webm excerpt behind the App Store scene."
+      },
+      {
+        "name": "garage-loop",
+        "value": "opacity: .14",
+        "purpose": "Muted garage-loop.webm excerpt behind the modifications scene."
+      },
+      {
+        "name": "preview-visibility",
+        "value": "pause",
+        "purpose": "Pause hidden, offscreen or manually paused loops and both loops during full video playback. Skip preview loading with reduced motion, Save Data or missing VP9 support."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1140px"
+      },
+      {
+        "name": "tablet",
+        "value": "940px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "narrow",
+        "value": "365px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "App Store gig",
+      "kind": "button",
+      "refersTo": "gig",
+      "description": "Primary link to the service on Fiverr.",
+      "html": "<a class=\"ds-gig\" href=\"https://www.fiverr.com/monsdev/fix-your-app-store-rejection-and-get-your-ios-app-approved\">View App Store gig on Fiverr <svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19 19 5M6 5h13v13\"/></svg></a>",
+      "css": ".ds-gig{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;gap:12px;min-height:54px;padding:12px 24px;font:770 1rem/1.52 \"TASA Orbiter\",sans-serif;background:var(--aqua,#54dcff);color:#02122a;text-decoration:none;border-radius:99px}.ds-gig:is(:hover,:active){background:color-mix(in srgb,var(--aqua,#54dcff),white 30%)}.ds-gig:hover svg{transform:translate(2px,-2px)}.ds-gig:focus-visible{outline:3px solid var(--aqua,#54dcff);outline-offset:5px}"
+    },
+    {
+      "name": "Modification gig",
+      "kind": "button",
+      "refersTo": "gig-modifications",
+      "description": "Primary link to the service on Fiverr.",
+      "html": "<a class=\"ds-gig\" href=\"https://www.fiverr.com/monsdev/reverse-engineer-and-modify-closed-source-software-or-games\">View modification gig on Fiverr <svg width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19 19 5M6 5h13v13\"/></svg></a>",
+      "css": ".ds-gig{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;gap:12px;min-height:54px;padding:12px 24px;font:770 1rem/1.52 \"TASA Orbiter\",sans-serif;background:var(--green,#a1eb8b);color:#02122a;text-decoration:none;border-radius:99px}.ds-gig:is(:hover,:active){background:color-mix(in srgb,var(--green,#a1eb8b),white 30%)}.ds-gig:hover svg{transform:translate(2px,-2px)}.ds-gig:focus-visible{outline:3px solid var(--green,#a1eb8b);outline-offset:5px}"
+    },
+    {
+      "name": "Watch video",
+      "kind": "button",
+      "refersTo": "watch",
+      "description": "Video trigger with duration.",
+      "html": "<button class=\"ds-watch\" type=\"button\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><circle cx=\"16\" cy=\"16\" r=\"14.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\"/><path fill=\"currentColor\" d=\"M13 10v12l9-6z\"/></svg>Watch video · 0:29</button>",
+      "css": ".ds-watch{display:inline-flex;align-items:center;gap:12px;padding:0;min-height:54px;background:none;color:var(--ink,#f6faff);border:0;cursor:pointer;font:620 1rem/1.52 \"TASA Orbiter\",sans-serif;font-variant-numeric:tabular-nums}.ds-watch svg,.ds-watch:is(:hover,:active){color:var(--aqua,#54dcff)}.ds-watch:focus-visible{outline:3px solid var(--aqua,#54dcff);outline-offset:5px}"
+    },
+    {
+      "name": "Current service",
+      "kind": "nav",
+      "refersTo": "service-link-current",
+      "description": "Sticky header location marker.",
+      "html": "<a class=\"ds-nav\" href=\"#app-store\" aria-current=\"location\">App Store Rejections</a>",
+      "css": ".ds-nav{display:inline-block;padding:12px 0;font:630 1rem/1.52 \"TASA Orbiter\",sans-serif;color:#e7f1ff;text-decoration:none}.ds-nav:is([aria-current],:hover,:active){color:var(--aqua,#54dcff);text-decoration:underline 2px;text-underline-offset:12px}.ds-nav:focus-visible{outline:3px solid var(--aqua,#54dcff);outline-offset:5px}"
+    },
+    {
+      "name": "Example interface",
+      "kind": "custom",
+      "refersTo": "example",
+      "description": "Modified reveals an additional control.",
+      "html": "<fieldset class=\"ds-example\" aria-label=\"Example interface\"><label><input type=\"radio\" name=\"ds-version\" checked>Original</label><label><input type=\"radio\" name=\"ds-version\" value=\"modified\">Modified</label><div class=\"ds-rows\"><div>Drive</div><div>Boost</div><div>+ Glide Mode</div></div></fieldset>",
+      "css": ".ds-example{display:grid;grid-template-columns:1fr 1fr;gap:6px;box-sizing:border-box;width:min(315px,100%);min-width:0;margin:0;padding:14px;background:#0e191c;color:#f6f7ed;border:1px solid #648173;border-radius:15px;font:680 1rem/1.52 \"TASA Orbiter\",sans-serif}.ds-example label{position:relative;text-align:center;padding:10px 0;border-radius:7px;color:#c5d8d1}.ds-example input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer}.ds-example label:is(:hover,:active){background:#1b3328}.ds-example label:has(:focus-visible){outline:2px solid white;outline-offset:2px}.ds-example label:has(:checked),.ds-rows div:last-child{background:var(--green,#a1eb8b);color:#061011}.ds-rows{grid-column:1/-1;display:grid;gap:6px;height:126px;margin-top:4px}.ds-rows div{display:flex;align-items:center;padding:5px 12px;border-radius:5px;background:#233035}.ds-rows div:last-child{display:none}.ds-example:has([value=modified]:checked){border-color:var(--green,#a1eb8b)}.ds-example:has([value=modified]:checked) .ds-rows div:last-child{display:flex}"
+    },
+    {
+      "name": "Background playback",
+      "kind": "button",
+      "refersTo": "motion",
+      "description": "One sticky header button pauses or resumes both WebM excerpts. Full MP4 playback starts separately on request.",
+      "html": "<button type=\"button\" class=\"ds-motion\" aria-label=\"Pause background videos\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path class=\"ds-pause\" d=\"M10 8v8m4-8v8\"/><path class=\"ds-play\" d=\"m10 8 6 4-6 4z\"/></svg></button>",
+      "css": ".ds-motion{display:grid;place-items:center;width:44px;height:44px;color:#b6ccea;border:none;padding:0;background:none;cursor:pointer}.ds-motion:is(:hover,:active){color:white}.ds-motion:focus-visible{outline:3px solid var(--aqua,#54dcff);outline-offset:5px}.ds-motion.ds-paused .ds-pause,.ds-motion:not(.ds-paused) .ds-play{display:none}@media(prefers-reduced-motion:reduce){.ds-motion{display:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The two Fiverr covers",
+    "overview": "The Alpine Lake phone opens the App Store service in cobalt light. A low-poly racing car introduces software and game modifications in a dark green studio. Each scene pairs the original artwork with a two-line title and a direct invitation to view the gig.\n\nThis system applies only to [the Fiverr page](index.html), [its stylesheet](style.css) and [its interactions](page.js). The [surface brief](../.impeccable/surfaces/fiverr-index-html.md) records the direction.",
+    "keyCharacteristics": [
+      "Each service has a distinct display face and accent.",
+      "Both scenes share a reading face, starting price, Fiverr link and video control."
+    ],
+    "rules": [],
+    "dos": [
+      "Do keep the starting price and scope beside each service action.",
+      "Do keep the phone and car clear of the reading column."
+    ],
+    "donts": [
+      "Don't imply that the App Store case guarantees approval.",
+      "Don't apply these page styles to the portfolio or game pages."
+    ]
+  }
+}
